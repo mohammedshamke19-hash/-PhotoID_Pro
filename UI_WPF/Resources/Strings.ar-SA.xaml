@@ -1,0 +1,180 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    
+    <!-- Navigation -->
+    <sys:String x:Key="Nav_Capture">التقاط</sys:String>
+    <sys:String x:Key="Nav_Enhance">تحسين</sys:String>
+    <sys:String x:Key="Nav_Background">الخلفية</sys:String>
+    <sys:String x:Key="Nav_Templates">القوالب</sys:String>
+    <sys:String x:Key="Nav_Print">طباعة</sys:String>
+    <sys:String x:Key="Nav_Archive">الأرشيف</sys:String>
+    <sys:String x:Key="Nav_Settings">الإعدادات</sys:String>
+
+    <!-- Headers -->
+    <sys:String x:Key="Header_CameraControl">تحكم الكاميرا</sys:String>
+    <sys:String x:Key="Header_Status">الحالة</sys:String>
+    <sys:String x:Key="Header_Adjustments">تعديلات</sys:String>
+    <sys:String x:Key="Header_QuickActions">إجراءات سريعة</sys:String>
+    <sys:String x:Key="Header_BgTools">أدوات الخلفية</sys:String>
+    <sys:String x:Key="Header_AIAuto">تحسين تلقائي ذكي</sys:String>
+    <sys:String x:Key="Header_Output">المخرجات والتصدير</sys:String>
+    <sys:String x:Key="Header_PrinterSetup">إعداد الطابعة</sys:String>
+    <sys:String x:Key="Header_PrePrint">فحص قبل الطباعة</sys:String>
+    <sys:String x:Key="Header_Finalize">إنهاء</sys:String>
+    <sys:String x:Key="Header_Categories">الفئات</sys:String>
+    <sys:String x:Key="Header_General">إعدادات عامة</sys:String>
+    <sys:String x:Key="Header_SysHealth">حالة النظام</sys:String>
+
+    <!-- Buttons -->
+    <sys:String x:Key="Btn_CapturePhoto">التقاط الصورة</sys:String>
+    <sys:String x:Key="Btn_ProcessAI">معالجة بالذكاء الاصطناعي</sys:String>
+    <sys:String x:Key="Btn_Save">حفظ الملف</sys:String>
+    <sys:String x:Key="Btn_PrintNow">طباعة الآن</sys:String>
+    <sys:String x:Key="Btn_Import">استيراد صورة</sys:String>
+    <sys:String x:Key="Btn_CamSettings">إعدادات الكاميرا</sys:String>
+    <sys:String x:Key="Btn_ResetAll">إعادة تعيين</sys:String>
+    <sys:String x:Key="Btn_HoldCompare">اضغط للمقارنة</sys:String>
+    <sys:String x:Key="Btn_ApplyAI">تطبيق الإصلاح</sys:String>
+    <sys:String x:Key="Btn_RemoveBg">إزالة الخلفية</sys:String>
+    <sys:String x:Key="Btn_RefineEdge">تحسين الحواف</sys:String>
+    <sys:String x:Key="Btn_AdvSettings">إعدادات متقدمة</sys:String>
+    <sys:String x:Key="Btn_SavePDF">حفظ كـ PDF</sys:String>
+    <sys:String x:Key="Btn_Browse">تصفح</sys:String>
+    <sys:String x:Key="Btn_SaveChanges">حفظ التغييرات</sys:String>
+    <sys:String x:Key="Btn_ResetDefaults">إعدادات افتراضية</sys:String>
+    <sys:String x:Key="Btn_Undo">تراجع</sys:String>
+    <sys:String x:Key="Btn_Redo">إعادة</sys:String>
+    <sys:String x:Key="Btn_Reset">إلغاء</sys:String>
+
+    <!-- Labels & text -->
+    <sys:String x:Key="Status_Ready">جاهز</sys:String>
+    <sys:String x:Key="Status_AutoActive">التحسين التلقائي نشط</sys:String>
+    <sys:String x:Key="Status_FaceAlign">محاذاة الوجه مفعلة</sys:String>
+    <sys:String x:Key="Lbl_CommonAdj">التعديلات الشائعة المتاحة هنا.</sys:String>
+    <sys:String x:Key="Lbl_Flash">وضع الفلاش</sys:String>
+    <sys:String x:Key="Lbl_Timer">المؤقت</sys:String>
+    
+    <!-- Enhance -->
+    <sys:String x:Key="Grp_Light">الإضاءة</sys:String>
+    <sys:String x:Key="Grp_Color">الألوان</sys:String>
+    <sys:String x:Key="Grp_Detail">التفاصيل</sys:String>
+    <sys:String x:Key="Lbl_Bright">السطوع</sys:String>
+    <sys:String x:Key="Lbl_Contrast">التباين</sys:String>
+    <sys:String x:Key="Lbl_Exposure">التعريض</sys:String>
+    <sys:String x:Key="Lbl_Sat">التشبع</sys:String>
+    <sys:String x:Key="Lbl_Temp">حرارة اللون</sys:String>
+    <sys:String x:Key="Lbl_Tint">صبغة</sys:String>
+    <sys:String x:Key="Lbl_Sharp">الحدة</sys:String>
+    <sys:String x:Key="Lbl_Sharpness">الحدة</sys:String>
+    
+    <!-- AI Checkboxes -->
+    <sys:String x:Key="Chk_Skin">تنقيح البشرة</sys:String>
+    <sys:String x:Key="Chk_Light">إصلاح الإضاءة</sys:String>
+    <sys:String x:Key="Chk_Sharpen">تحسين التفاصيل</sys:String>
+    
+    <!-- Background -->
+    <sys:String x:Key="Grp_AIRemoval">إزالة ذكية</sys:String>
+    <sys:String x:Key="Grp_SolidColor">لون ثابت</sys:String>
+    <sys:String x:Key="Status_SubjectDetected">تم اكتشاف الوجه</sys:String>
+
+    <!-- Common Values -->
+    <sys:String x:Key="Val_Auto">تلقائي</sys:String>
+    <sys:String x:Key="Val_On">تشغيل</sys:String>
+    <sys:String x:Key="Val_Off">إيقاف</sys:String>
+    <sys:String x:Key="Val_None">لا شيء</sys:String>
+    <sys:String x:Key="Val_3Sec">3 ثواني</sys:String>
+    <sys:String x:Key="Val_10Sec">10 ثواني</sys:String>
+
+    <!-- Output -->
+    <sys:String x:Key="Lbl_FileName">اسم الملف</sys:String>
+    <sys:String x:Key="Lbl_Format">الصيغة</sys:String>
+    <sys:String x:Key="Lbl_PrintLayout">تخطيط الطباعة</sys:String>
+    
+    <!-- Print -->
+    <sys:String x:Key="Lbl_SelectPrinter">اختر الطابعة</sys:String>
+    <sys:String x:Key="Lbl_PaperSize">حجم الورق</sys:String>
+    <sys:String x:Key="Lbl_PaperType">نوع الورق</sys:String>
+    <sys:String x:Key="Lbl_Orientation">الاتجاه</sys:String>
+    <sys:String x:Key="Lbl_Copies">النسخ</sys:String>
+    <sys:String x:Key="Opt_Portrait">عمودي</sys:String>
+    <sys:String x:Key="Opt_Landscape">أفقي</sys:String>
+    <sys:String x:Key="Lbl_Zoom">تكبير</sys:String>
+    <sys:String x:Key="Status_ResHigh">الدقة: عالية (300dpi)</sys:String>
+    <sys:String x:Key="Status_MarginsSafe">الهوامش: آمنة</sys:String>
+    <sys:String x:Key="Status_ColorsCMYK">الألوان: محاكاة CMYK</sys:String>
+
+    <!-- Settings Categories -->
+    <sys:String x:Key="Cat_General">عام</sys:String>
+    <sys:String x:Key="Cat_Camera">الكاميرا والأجهزة</sys:String>
+    <sys:String x:Key="Cat_AI">معالجة الذكاء الاصطناعي</sys:String>
+    <sys:String x:Key="Cat_Templates">إعداد القوالب</sys:String>
+    <sys:String x:Key="Cat_Printers">الطابعات</sys:String>
+    <sys:String x:Key="Cat_Account">حساب المستخدم</sys:String>
+    <sys:String x:Key="Cat_About">حول ومساعدة</sys:String>
+
+    <!-- Settings Fields -->
+    <sys:String x:Key="Lbl_Language">اللغة</sys:String>
+    <sys:String x:Key="Lbl_Appearance">المظهر</sys:String>
+    <sys:String x:Key="Lbl_SaveLoc">موقع الحفظ الافتراضي</sys:String>
+    <sys:String x:Key="Lbl_AutoSave">فاصل الحفظ التلقائي</sys:String>
+    <sys:String x:Key="Lbl_Notifications">إشعارات سطح المكتب</sys:String>
+    <sys:String x:Key="Msg_NotifyPopup">إظهار تنبيه عند اكتمال المعالجة</sys:String>
+    <sys:String x:Key="Lbl_License">الترخيص:</sys:String>
+    <sys:String x:Key="Lbl_Version">الإصدار:</sys:String>
+    <sys:String x:Key="Lbl_DiskSpace">مساحة القرص:</sys:String>
+
+    <sys:String x:Key="Msg_FileNotFound">لم يتم العثور على الملف الأصلي.</sys:String>
+    <sys:String x:Key="Msg_AIError">خطأ في الذكاء الاصطناعي</sys:String>
+    <sys:String x:Key="Msg_EnhancementError">خطأ في التحسين</sys:String>
+    <sys:String x:Key="Msg_AIComplete">تمت معالجة الذكاء الاصطناعي بنجاح!</sys:String>
+    <sys:String x:Key="Msg_AppliedTemplate">تم تطبيق القالب: {0}</sys:String>
+    <sys:String x:Key="Msg_SavedArchived">تم الحفظ والأرشفة!</sys:String>
+    <sys:String x:Key="Msg_AISuccess">تم تطبيق التحسينات!</sys:String>
+    <sys:String x:Key="Msg_Reset">تم إعادة تعيين التعديلات</sys:String>
+    <sys:String x:Key="Msg_Processing">جاري المعالجة...</sys:String>
+    <sys:String x:Key="Msg_Error">خطأ</sys:String>
+    <sys:String x:Key="Status_CameraOff">الكاميرا متوقفة</sys:String>
+    <sys:String x:Key="Status_CameraStarted">تم تشغيل الكاميرا</sys:String>
+    <sys:String x:Key="Status_CameraFailed">فشل فتح الكاميرا</sys:String>
+    <sys:String x:Key="Status_CameraResumed">تم استئناف الكاميرا</sys:String>
+    <sys:String x:Key="Msg_CameraError">تعذر فتح الكاميرا. يرجى التحقق من التوصيل.</sys:String>
+    <sys:String x:Key="Msg_Captured">تم الالتقاط والتشفير. جاهز.</sys:String>
+    <sys:String x:Key="Btn_StartCamera">تشغيل الكاميرا</sys:String>
+    <sys:String x:Key="Btn_ResumeCamera">استئناف الكاميرا</sys:String>
+    <sys:String x:Key="Msg_NoImage">لم يتم التقاط صورة!</sys:String>
+    <sys:String x:Key="Msg_CacheError">فشل تحميل الصورة من الذاكرة المؤقتة.</sys:String>
+    <sys:String x:Key="Msg_Corrupted">بيانات الصورة تالفة.</sys:String>
+    <sys:String x:Key="Msg_Printed">تم طباعة {0}</sys:String>
+    <sys:String x:Key="Msg_PhotoTooLarge">الصورة كبيرة جداً للورق القياسي!</sys:String>
+    <sys:String x:Key="Msg_NoPrintImage">لا توجد صورة للطباعة!</sys:String>
+    <sys:String x:Key="Msg_RunningAI">جاري تشغيل تحسين الذكاء الاصطناعي...</sys:String>
+    <sys:String x:Key="Msg_CaptureFirst">يرجى التقاط صورة أولاً.</sys:String>
+    <sys:String x:Key="Msg_AIFailed">فشل الذكاء الاصطناعي: {0}</sys:String>
+    <sys:String x:Key="Msg_RemovingBg">جاري إزالة الخلفية...</sys:String>
+    <sys:String x:Key="Msg_BgRemoved">تم إزالة الخلفية!</sys:String>
+    <sys:String x:Key="Lbl_AIProcessing">جاري المعالجة بالذكاء الاصطناعي...</sys:String>
+    <sys:String x:Key="Btn_Cancel">إلغاء</sys:String>
+    
+    <!-- Archive -->
+    <sys:String x:Key="Header_ClientArchive">أرشيف العملاء</sys:String>
+    <sys:String x:Key="Header_SessionDetails">تفاصيل الجلسة</sys:String>
+    <sys:String x:Key="Btn_LoadSession">تحميل الجلسة</sys:String>
+    <sys:String x:Key="Btn_Reprint">إعادة الطباعة</sys:String>
+    <sys:String x:Key="Btn_Delete">حذف</sys:String>
+    
+    <!-- Templates -->
+    <sys:String x:Key="Header_QuickTemplates">قوالب سريعة</sys:String>
+    <sys:String x:Key="Tmpl_IDCard">بطاقة هوية</sys:String>
+    <sys:String x:Key="Tmpl_Passport">جواز سفر</sys:String>
+    <sys:String x:Key="Tmpl_Visa">تأشيرة</sys:String>
+
+    <!-- Backgrounds -->
+    <sys:String x:Key="Header_BgGallery">معرض الخلفيات</sys:String>
+    <sys:String x:Key="Bg_White">أبيض</sys:String>
+    <sys:String x:Key="Bg_LightBlue">أزرق فاتح</sys:String>
+    <sys:String x:Key="Bg_LightGray">رمادي فاتح</sys:String>
+    <sys:String x:Key="Bg_Gradient">تدرج لوني</sys:String>
+    <sys:String x:Key="Bg_Office">مكتب</sys:String>
+    <sys:String x:Key="Bg_Studio">ستوديو</sys:String>
+</ResourceDictionary>

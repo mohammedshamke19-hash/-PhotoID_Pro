@@ -1,0 +1,180 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    
+    <!-- Navigation -->
+    <sys:String x:Key="Nav_Capture">Capture</sys:String>
+    <sys:String x:Key="Nav_Enhance">Enhance</sys:String>
+    <sys:String x:Key="Nav_Background">Background</sys:String>
+    <sys:String x:Key="Nav_Templates">Templates</sys:String>
+    <sys:String x:Key="Nav_Print">Print</sys:String>
+    <sys:String x:Key="Nav_Archive">Archive</sys:String>
+    <sys:String x:Key="Nav_Settings">Settings</sys:String>
+
+    <!-- Headers -->
+    <sys:String x:Key="Header_CameraControl">Camera Control</sys:String>
+    <sys:String x:Key="Header_Status">Status</sys:String>
+    <sys:String x:Key="Header_Adjustments">Adjustments</sys:String>
+    <sys:String x:Key="Header_QuickActions">Quick Actions</sys:String>
+    <sys:String x:Key="Header_BgTools">Background Tools</sys:String>
+    <sys:String x:Key="Header_AIAuto">AI Auto-Enhance</sys:String>
+    <sys:String x:Key="Header_Output">Output &amp; Export</sys:String>
+    <sys:String x:Key="Header_PrinterSetup">Printer Setup</sys:String>
+    <sys:String x:Key="Header_PrePrint">Pre-Print Check</sys:String>
+    <sys:String x:Key="Header_Finalize">Finalize</sys:String>
+    <sys:String x:Key="Header_Categories">Categories</sys:String>
+    <sys:String x:Key="Header_General">General Settings</sys:String>
+    <sys:String x:Key="Header_SysHealth">System Health</sys:String>
+
+    <!-- Buttons -->
+    <sys:String x:Key="Btn_CapturePhoto">Capture Photo</sys:String>
+    <sys:String x:Key="Btn_ProcessAI">Process with AI</sys:String>
+    <sys:String x:Key="Btn_Save">Save File</sys:String>
+    <sys:String x:Key="Btn_PrintNow">Print Now</sys:String>
+    <sys:String x:Key="Btn_Import">Import Image</sys:String>
+    <sys:String x:Key="Btn_CamSettings">Camera Settings</sys:String>
+    <sys:String x:Key="Btn_ResetAll">Reset All</sys:String>
+    <sys:String x:Key="Btn_HoldCompare">Hold to Compare</sys:String>
+    <sys:String x:Key="Btn_ApplyAI">Apply Auto-Fix</sys:String>
+    <sys:String x:Key="Btn_RemoveBg">Remove Background</sys:String>
+    <sys:String x:Key="Btn_RefineEdge">Refine Edge</sys:String>
+    <sys:String x:Key="Btn_AdvSettings">Advanced Settings</sys:String>
+    <sys:String x:Key="Btn_SavePDF">Save as PDF</sys:String>
+    <sys:String x:Key="Btn_Browse">Browse</sys:String>
+    <sys:String x:Key="Btn_SaveChanges">Save Changes</sys:String>
+    <sys:String x:Key="Btn_ResetDefaults">Reset Defaults</sys:String>
+    <sys:String x:Key="Btn_Undo">Undo</sys:String>
+    <sys:String x:Key="Btn_Redo">Redo</sys:String>
+    <sys:String x:Key="Btn_Reset">Reset</sys:String>
+
+    <!-- Labels & text -->
+    <sys:String x:Key="Status_Ready">Ready</sys:String>
+    <sys:String x:Key="Status_AutoActive">Auto Enhance Active</sys:String>
+    <sys:String x:Key="Status_FaceAlign">Face Alignment On</sys:String>
+    <sys:String x:Key="Lbl_CommonAdj">Common adjustments available here.</sys:String>
+    <sys:String x:Key="Lbl_Flash">Flash Mode</sys:String>
+    <sys:String x:Key="Lbl_Timer">Timer</sys:String>
+    
+    <!-- Enhance -->
+    <sys:String x:Key="Grp_Light">Light</sys:String>
+    <sys:String x:Key="Grp_Color">Color</sys:String>
+    <sys:String x:Key="Grp_Detail">Detail</sys:String>
+    <sys:String x:Key="Lbl_Bright">Brightness</sys:String>
+    <sys:String x:Key="Lbl_Contrast">Contrast</sys:String>
+    <sys:String x:Key="Lbl_Exposure">Exposure</sys:String>
+    <sys:String x:Key="Lbl_Sat">Saturation</sys:String>
+    <sys:String x:Key="Lbl_Temp">Temperature</sys:String>
+    <sys:String x:Key="Lbl_Tint">Tint</sys:String>
+    <sys:String x:Key="Lbl_Sharp">Sharpness</sys:String>
+    <sys:String x:Key="Lbl_Sharpness">Sharpness</sys:String>
+    
+    <!-- AI Checkboxes -->
+    <sys:String x:Key="Chk_Skin">Skin Retouching</sys:String>
+    <sys:String x:Key="Chk_Light">Fix Lighting</sys:String>
+    <sys:String x:Key="Chk_Sharpen">Sharpen Details</sys:String>
+    
+    <!-- Background -->
+    <sys:String x:Key="Grp_AIRemoval">AI Removal</sys:String>
+    <sys:String x:Key="Grp_SolidColor">Solid Color</sys:String>
+    <sys:String x:Key="Status_SubjectDetected">Subject Detected</sys:String>
+
+    <!-- Common Values -->
+    <sys:String x:Key="Val_Auto">Auto</sys:String>
+    <sys:String x:Key="Val_On">On</sys:String>
+    <sys:String x:Key="Val_Off">Off</sys:String>
+    <sys:String x:Key="Val_None">None</sys:String>
+    <sys:String x:Key="Val_3Sec">3 Seconds</sys:String>
+    <sys:String x:Key="Val_10Sec">10 Seconds</sys:String>
+
+    <!-- Output -->
+    <sys:String x:Key="Lbl_FileName">File Name</sys:String>
+    <sys:String x:Key="Lbl_Format">Format</sys:String>
+    <sys:String x:Key="Lbl_PrintLayout">Print Layout</sys:String>
+    
+    <!-- Print -->
+    <sys:String x:Key="Lbl_SelectPrinter">Select Printer</sys:String>
+    <sys:String x:Key="Lbl_PaperSize">Paper Size</sys:String>
+    <sys:String x:Key="Lbl_PaperType">Paper Type</sys:String>
+    <sys:String x:Key="Lbl_Orientation">Orientation</sys:String>
+    <sys:String x:Key="Lbl_Copies">Copies</sys:String>
+    <sys:String x:Key="Opt_Portrait">Portrait</sys:String>
+    <sys:String x:Key="Opt_Landscape">Landscape</sys:String>
+    <sys:String x:Key="Lbl_Zoom">Zoom</sys:String>
+    <sys:String x:Key="Status_ResHigh">Resolution: High (300dpi)</sys:String>
+    <sys:String x:Key="Status_MarginsSafe">Margins: Safe</sys:String>
+    <sys:String x:Key="Status_ColorsCMYK">Colors: CMYK Simulated</sys:String>
+
+    <!-- Settings Categories -->
+    <sys:String x:Key="Cat_General">General</sys:String>
+    <sys:String x:Key="Cat_Camera">Camera &amp; Devices</sys:String>
+    <sys:String x:Key="Cat_AI">AI Processing</sys:String>
+    <sys:String x:Key="Cat_Templates">Templates Setup</sys:String>
+    <sys:String x:Key="Cat_Printers">Printers</sys:String>
+    <sys:String x:Key="Cat_Account">User Account</sys:String>
+    <sys:String x:Key="Cat_About">About &amp; Help</sys:String>
+
+    <!-- Settings Fields -->
+    <sys:String x:Key="Lbl_Language">Language</sys:String>
+    <sys:String x:Key="Lbl_Appearance">Appearance</sys:String>
+    <sys:String x:Key="Lbl_SaveLoc">Default Save Location</sys:String>
+    <sys:String x:Key="Lbl_AutoSave">Auto-Save Interval</sys:String>
+    <sys:String x:Key="Lbl_Notifications">Desktop Notifications</sys:String>
+    <sys:String x:Key="Msg_NotifyPopup">Show popups when processing completes</sys:String>
+    <sys:String x:Key="Lbl_License">License:</sys:String>
+    <sys:String x:Key="Lbl_Version">Version:</sys:String>
+    <sys:String x:Key="Lbl_DiskSpace">Disk Space:</sys:String>
+    
+    <sys:String x:Key="Msg_FileNotFound">Original file not found.</sys:String>
+    <sys:String x:Key="Msg_AIError">AI Error</sys:String>
+    <sys:String x:Key="Msg_EnhancementError">Enhancement Error</sys:String>
+    <sys:String x:Key="Msg_AIComplete">AI Processing Complete!</sys:String>
+    <sys:String x:Key="Msg_AppliedTemplate">Applied Template: {0}</sys:String>
+    <sys:String x:Key="Msg_SavedArchived">Saved and Archived!</sys:String>
+    <sys:String x:Key="Msg_AISuccess">AI Enhancements Applied!</sys:String>
+    <sys:String x:Key="Msg_Reset">Adjustments Reset</sys:String>
+    <sys:String x:Key="Msg_Processing">Processing...</sys:String>
+    <sys:String x:Key="Msg_Error">Error</sys:String>
+    <sys:String x:Key="Status_CameraOff">Camera Off</sys:String>
+    <sys:String x:Key="Status_CameraStarted">Camera Started</sys:String>
+    <sys:String x:Key="Status_CameraFailed">Camera Failed to Open</sys:String>
+    <sys:String x:Key="Status_CameraResumed">Camera Resumed</sys:String>
+    <sys:String x:Key="Msg_CameraError">Could not open camera. Please check connection.</sys:String>
+    <sys:String x:Key="Msg_Captured">Captured &amp; Encrypted. Ready.</sys:String>
+    <sys:String x:Key="Btn_StartCamera">Start Camera</sys:String>
+    <sys:String x:Key="Btn_ResumeCamera">Resume Camera</sys:String>
+    <sys:String x:Key="Msg_NoImage">No image captured!</sys:String>
+    <sys:String x:Key="Msg_CacheError">Failed to load image from cache.</sys:String>
+    <sys:String x:Key="Msg_Corrupted">Image data is corrupted.</sys:String>
+    <sys:String x:Key="Msg_Printed">Printed {0}</sys:String>
+    <sys:String x:Key="Msg_PhotoTooLarge">Photo too large for standard paper!</sys:String>
+    <sys:String x:Key="Msg_NoPrintImage">No image to print!</sys:String>
+    <sys:String x:Key="Msg_RunningAI">Running AI Enhancement...</sys:String>
+    <sys:String x:Key="Msg_CaptureFirst">Please capture a photo first.</sys:String>
+    <sys:String x:Key="Msg_AIFailed">AI Failed: {0}</sys:String>
+    <sys:String x:Key="Msg_RemovingBg">Removing Background...</sys:String>
+    <sys:String x:Key="Msg_BgRemoved">Background Removed!</sys:String>
+    <sys:String x:Key="Lbl_AIProcessing">AI Processing...</sys:String>
+    <sys:String x:Key="Btn_Cancel">Cancel</sys:String>
+    
+    <!-- Archive -->
+    <sys:String x:Key="Header_ClientArchive">Client Archive</sys:String>
+    <sys:String x:Key="Header_SessionDetails">Session Details</sys:String>
+    <sys:String x:Key="Btn_LoadSession">Load Session</sys:String>
+    <sys:String x:Key="Btn_Reprint">Reprint</sys:String>
+    <sys:String x:Key="Btn_Delete">Delete</sys:String>
+    
+    <!-- Templates -->
+    <sys:String x:Key="Header_QuickTemplates">Quick Templates</sys:String>
+    <sys:String x:Key="Tmpl_IDCard">ID Card</sys:String>
+    <sys:String x:Key="Tmpl_Passport">Passport</sys:String>
+    <sys:String x:Key="Tmpl_Visa">Visa</sys:String>
+
+    <!-- Backgrounds -->
+    <sys:String x:Key="Header_BgGallery">Background Gallery</sys:String>
+    <sys:String x:Key="Bg_White">White</sys:String>
+    <sys:String x:Key="Bg_LightBlue">Light Blue</sys:String>
+    <sys:String x:Key="Bg_LightGray">Light Gray</sys:String>
+    <sys:String x:Key="Bg_Gradient">Gradient</sys:String>
+    <sys:String x:Key="Bg_Office">Office</sys:String>
+    <sys:String x:Key="Bg_Studio">Studio</sys:String>
+</ResourceDictionary>
